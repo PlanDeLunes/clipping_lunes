@@ -169,7 +169,7 @@ Che, este lunes hay opciones copadas. Te las ordeno por tipo:
 💡 TIP: [Un dato positivo o curioso sobre alguna actividad]
 
 Buen Lunes! 🖤
-— @PlanLunes
+— [@PlanLunes](https://www.instagram.com/planlunes/)
 
 #AgendaDeLunes #PlanLunes #CulturaCABA
 
