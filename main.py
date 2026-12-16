@@ -11,12 +11,24 @@ print(f"🔑 Groq API Key configurada: {'SÍ' if GROQ_API_KEY else 'NO'}")
 print(f"🤖 Telegram Token configurado: {'SÍ' if TELEGRAM_TOKEN else 'NO'}")
 print(f"📱 Chat ID configurado: {'SÍ' if TELEGRAM_CHAT_ID else 'NO'}")
 
-# Fuentes a consultar
+# Fuentes a consultar (incluye fuentes oficiales + eventos recurrentes de lunes)
 FUENTES = [
+    # Fuentes oficiales de CABA
     "https://turismo.buenosaires.gob.ar/es/que-hacer-en-la-ciudad",
     "https://www.alternativateatral.com/",
     "https://buenosaires.gob.ar/gcaba_historico/cultura/patrimonio-de-la-ciudad/agenda",
     "https://buenosaires.gob.ar/gcaba_historico/programas-publicos-2026",
+    # Eventos recurrentes de los lunes
+    "https://www.labombadetiempo.com/",
+    "https://www.eventbrite.com.ar/o/rie-palermo-67397904793",
+    "https://ccarmoza.com/",
+    "https://jazzvoyeur.com.ar/",
+    "https://www.clubseverino.com.ar/",
+    "https://www.boletera.com.ar/folkyoumondays/folk-you-mondays-1234",
+    "https://malba.org.ar/",
+    "https://www.bellasartes.gob.ar/",
+    "http://www.centroculturalrecoleta.org/",
+    "https://www.bn.gov.ar/",
 ]
 
 def obtener_contenido_fuentes():
@@ -88,8 +100,7 @@ REGLAS GENERALES:
 - Usá emojis específicos según el tipo de actividad:
   * 🎭 Teatro / Stand up / Comedy
   * 🎷 Jazz / Música en vivo
-  * 🎙️ Humor / Monólogos
-  * 👟 Recorridos caminados / Visitas guiadas (NO autoguiados)
+  * 🎙️ Humor / Monólogos  * 👟 Recorridos caminados / Visitas guiadas (NO autoguiados)
   * 🎨 Museos / Arte / Exposiciones
   * 💃 Tango / Danza
   * 🎬 Cine
@@ -157,10 +168,10 @@ Che, este lunes hay opciones copadas. Te las ordeno por tipo:
 
 💡 TIP: [Un dato positivo o curioso sobre alguna actividad]
 
-Buen lunes! 🖤
+Buen Lunes! 🖤
 — @PlanLunes
 
-#AgendaDeLunes #CulturaCABA
+#AgendaDeLunes #PlanLunes #CulturaCABA
 
 Contenido crudo de las fuentes:
 {contenido_crudo[:8000]}
