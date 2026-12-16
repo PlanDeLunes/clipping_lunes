@@ -121,7 +121,7 @@ Contenido crudo de las fuentes:
         "Content-Type": "application/json"
     }
     data = {
-        "model": "llama-3.3-70b-versatile",
+        "model": "openai/gpt-oss-20b",
         "messages": [
             {"role": "system", "content": "Sos un curador cultural de CABA. Respondé siempre en español argentino."},
             {"role": "user", "content": prompt}
